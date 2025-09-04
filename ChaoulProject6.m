@@ -1,7 +1,4 @@
-% Julian Chaoul 
-% Project 6 
-% Once again apologies for the lateness of the project, I spent a long time
-% trying to figure everything out and I think it finally works
+% Julian Chaoul, Bifurcation movie
 a = -2:0.01:2; 
 y1 = (1 + sqrt(1 + 4 * a)) / 2; 
 y2 = (1 - sqrt(1 + 4 * a)) / 2; 
@@ -65,4 +62,5 @@ for ii = 1:length(a)
 end
 
 close(v);
+
 
